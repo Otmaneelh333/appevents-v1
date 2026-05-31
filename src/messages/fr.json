@@ -1,0 +1,415 @@
+{
+  "navigation": {
+    "brand": "Mariage Marocain 360",
+    "home": "Accueil",
+    "providers": "Prestataires",
+    "budget": "Budget",
+    "becomeProvider": "Devenir prestataire"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Mariage Marocain 360",
+      "title": "Trouvez les meilleurs prestataires pour un mariage marocain sans stress.",
+      "description": "Comparez les salles, traiteurs, photographes, orchestres et services essentiels dans une expérience claire, élégante et pensée pour les futurs mariés au Maroc.",
+      "primaryCta": "Explorer les prestataires",
+      "secondaryCta": "Estimer mon budget",
+      "imageAlt": "Décoration de mariage marocain élégante avec lanternes dorées et accents émeraude",
+      "searchLabel": "Rechercher un prestataire",
+      "searchPlaceholder": "Salle, traiteur, photographe...",
+      "stats": [
+        {
+          "value": "120+",
+          "label": "prestataires sélectionnés"
+        },
+        {
+          "value": "12",
+          "label": "villes couvertes"
+        },
+        {
+          "value": "48h",
+          "label": "pour recevoir des devis"
+        }
+      ]
+    },
+    "categories": {
+      "eyebrow": "Catégories",
+      "title": "Tous les essentiels du mariage au même endroit.",
+      "description": "Démarrez par un besoin précis et construisez une sélection cohérente selon votre ville, votre style et votre budget.",
+      "items": [
+        {
+          "label": "Salles de réception"
+        },
+        {
+          "label": "Photographes"
+        },
+        {
+          "label": "Traiteurs"
+        },
+        {
+          "label": "Orchestres"
+        },
+        {
+          "label": "Décoration florale"
+        },
+        {
+          "label": "Neggafates"
+        }
+      ]
+    },
+    "howItWorks": {
+      "eyebrow": "Comment ça marche",
+      "title": "Une recherche simple, structurée et rassurante.",
+      "description": "Le parcours reste volontairement léger pour avancer vite, comparer mieux et contacter les bons prestataires.",
+      "steps": [
+        {
+          "title": "Cherchez selon votre besoin",
+          "description": "Filtrez par catégorie, ville, style et niveau de budget pour trouver une première sélection pertinente."
+        },
+        {
+          "title": "Comparez les profils",
+          "description": "Consultez les notes, les services, les fourchettes de prix et les points forts avant de demander un devis."
+        },
+        {
+          "title": "Contactez avec confiance",
+          "description": "Envoyez une demande claire aux prestataires choisis et gardez une vision simple de vos prochaines étapes."
+        }
+      ]
+    },
+    "budget": {
+      "eyebrow": "Budget intelligent",
+      "title": "Estimez votre enveloppe avant de demander les devis.",
+      "description": "Préparez une première estimation réaliste selon le nombre d'invités, la ville et les postes importants du mariage.",
+      "cta": "Ouvrir l'estimateur",
+      "highlights": [
+        "Une répartition claire entre salle, repas, photo, musique et décoration.",
+        "Des repères adaptés au marché marocain pour mieux prioriser.",
+        "Une base simple à connecter plus tard à un service backend.",
+        "Des scénarios pour comparer une formule sobre, équilibrée ou premium."
+      ]
+    },
+    "featured": {
+      "eyebrow": "En vedette",
+      "title": "Prestataires recommandés pour lancer votre shortlist.",
+      "description": "Une sélection de démonstration pour préparer la marketplace avant l'intégration des vraies données backend.",
+      "ratingLabel": "Note moyenne du prestataire",
+      "ctaLabel": "Voir le profil",
+      "verifiedLabel": "Prestataire vérifié",
+      "providers": [
+        {
+          "name": "Palais Al Andalous",
+          "category": "Salle de réception",
+          "city": "Casablanca",
+          "description": "Un espace raffiné pour les grandes célébrations, avec accompagnement logistique et décoration sur mesure.",
+          "rating": 4.8,
+          "priceLabel": "À partir de 45 000 MAD",
+          "featuredLabel": "Premium"
+        },
+        {
+          "name": "Studio Noor",
+          "category": "Photographie",
+          "city": "Rabat",
+          "description": "Reportage photo et vidéo au style lumineux, naturel et adapté aux cérémonies marocaines.",
+          "rating": 4.7,
+          "priceLabel": "À partir de 8 500 MAD",
+          "featuredLabel": "Populaire"
+        },
+        {
+          "name": "Saveurs Fassi",
+          "category": "Traiteur",
+          "city": "Fès",
+          "description": "Menus marocains élégants, service soigné et options personnalisées pour réceptions familiales.",
+          "rating": 4.9,
+          "priceLabel": "Sur devis",
+          "featuredLabel": "Coup de cœur"
+        }
+      ]
+    },
+    "providers": {
+      "eyebrow": "Espace prestataires",
+      "title": "Une vitrine professionnelle pour recevoir des demandes qualifiées.",
+      "description": "La plateforme est pensée pour aider les prestataires à présenter leurs services, leurs villes, leurs prix et leurs disponibilités de façon claire.",
+      "cta": "Devenir prestataire",
+      "items": [
+        {
+          "title": "Profil premium",
+          "description": "Présentez vos services, vos atouts, vos zones d'intervention et vos formules dans une fiche claire."
+        },
+        {
+          "title": "Demandes de devis",
+          "description": "Recevez des demandes structurées avec les informations utiles pour répondre rapidement."
+        },
+        {
+          "title": "Visibilité locale",
+          "description": "Apparaissez dans les recherches par ville, catégorie et style de mariage."
+        },
+        {
+          "title": "Préparation dashboard",
+          "description": "Une base prête pour suivre plus tard les contacts, les devis et les performances."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions fréquentes",
+      "description": "Les réponses essentielles pour comprendre la plateforme avant les prochaines fonctionnalités MVP.",
+      "items": [
+        {
+          "question": "La plateforme couvre-t-elle tout le Maroc ?",
+          "answer": "Le MVP démarre avec les principales villes, puis la structure permet d'ajouter progressivement de nouvelles régions."
+        },
+        {
+          "question": "Les prix affichés sont-ils définitifs ?",
+          "answer": "Les prix servent de repères. Le tarif final dépend de la date, du nombre d'invités, des options et du devis du prestataire."
+        },
+        {
+          "question": "Puis-je demander plusieurs devis ?",
+          "answer": "Oui, l'objectif est de comparer plusieurs prestataires avant de prendre une décision."
+        },
+        {
+          "question": "Les prestataires pourront-ils gérer un dashboard ?",
+          "answer": "Oui, l'architecture prévoit une couche dashboard simple qui pourra être connectée à un backend REST."
+        }
+      ]
+    }
+  },
+  "providersPage": {
+    "hero": {
+      "eyebrow": "Marketplace prestataires",
+      "title": "Comparez les prestataires de mariage au Maroc.",
+      "description": "Recherchez par catégorie, ville et budget pour construire une shortlist claire avant de demander vos devis."
+    },
+    "filters": {
+      "searchLabel": "Rechercher un prestataire",
+      "searchPlaceholder": "Nom, catégorie, ville...",
+      "categoryLabel": "Catégorie",
+      "allCategories": "Toutes les catégories",
+      "cityLabel": "Ville",
+      "allCities": "Toutes les villes",
+      "sortLabel": "Trier les prestataires",
+      "reset": "Réinitialiser",
+      "results": "prestataires trouvés",
+      "oneResult": "prestataire trouvé"
+    },
+    "sort": {
+      "recommended": "Recommandés",
+      "rating": "Meilleures notes",
+      "priceAsc": "Prix croissant"
+    },
+    "categories": {
+      "venue": "Salle de réception",
+      "photography": "Photographie",
+      "catering": "Traiteur",
+      "music": "Orchestre",
+      "decor": "Décoration",
+      "neggafa": "Neggafa"
+    },
+    "cities": {
+      "casablanca": "Casablanca",
+      "rabat": "Rabat",
+      "marrakech": "Marrakech",
+      "fes": "Fès",
+      "tangier": "Tanger",
+      "agadir": "Agadir"
+    },
+    "cards": {
+      "ratingLabel": "Note moyenne du prestataire",
+      "ctaLabel": "Voir le profil",
+      "verifiedLabel": "Vérifié",
+      "featuredLabel": "En vedette",
+      "onRequest": "Sur devis",
+      "fromPrice": "À partir de {price} MAD",
+      "reviewCount": "avis"
+    },
+    "empty": {
+      "title": "Aucun prestataire ne correspond à ces filtres.",
+      "description": "Essayez une autre ville, une autre catégorie ou une recherche plus large pour retrouver des résultats.",
+      "action": "Voir tous les prestataires"
+    },
+    "providers": {
+      "palais-al-andalous": {
+        "name": "Palais Al Andalous",
+        "description": "Un espace raffiné pour les grandes célébrations, avec accompagnement logistique et décoration sur mesure."
+      },
+      "studio-noor": {
+        "name": "Studio Noor",
+        "description": "Reportage photo et vidéo au style lumineux, naturel et adapté aux cérémonies marocaines."
+      },
+      "saveurs-fassi": {
+        "name": "Saveurs Fassi",
+        "description": "Menus marocains élégants, service soigné et options personnalisées pour réceptions familiales."
+      },
+      "riad-ambra": {
+        "name": "Riad Ambra",
+        "description": "Adresse intime à Marrakech pour un mariage élégant, entre patio marocain et dîner sous les lumières."
+      },
+      "orchestre-nakhil": {
+        "name": "Orchestre Nakhil",
+        "description": "Animation musicale marocaine avec répertoire varié pour accompagner entrée, dîner et soirée."
+      },
+      "atelier-yasmine": {
+        "name": "Atelier Yasmine",
+        "description": "Décoration florale et scénographie de table avec palettes douces, matières nobles et finitions soignées."
+      },
+      "neggafa-lalla-meryem": {
+        "name": "Neggafa Lalla Meryem",
+        "description": "Tenues, bijoux et accompagnement cérémoniel pour sublimer les moments clés du mariage marocain."
+      },
+      "objectif-medina": {
+        "name": "Objectif Medina",
+        "description": "Photographie de mariage spontanée et élégante, avec une attention particulière aux détails traditionnels."
+      }
+    }
+  },
+  "budgetPage": {
+    "hero": {
+      "eyebrow": "Estimateur budget",
+      "title": "Préparez une première enveloppe réaliste.",
+      "description": "Choisissez la ville, le nombre d'invités et le niveau de prestation pour obtenir une répartition indicative du budget."
+    },
+    "form": {
+      "city": "Ville",
+      "guestCount": "Nombre d'invités",
+      "tier": "Niveau de prestation",
+      "guestPlaceholder": "120",
+      "submit": "Calculer le budget",
+      "submitting": "Calcul en cours..."
+    },
+    "result": {
+      "title": "Estimation",
+      "total": "Lancez le calcul",
+      "currency": "MAD"
+    },
+    "validation": {
+      "cityRequired": "Choisissez une ville.",
+      "guestCountMin": "Indiquez au moins 20 invités.",
+      "tierRequired": "Choisissez un niveau de prestation."
+    },
+    "cities": {
+      "casablanca": "Casablanca",
+      "rabat": "Rabat",
+      "marrakech": "Marrakech",
+      "fes": "Fès",
+      "tangier": "Tanger",
+      "agadir": "Agadir"
+    },
+    "tiers": {
+      "essential": "Essentiel",
+      "balanced": "Équilibré",
+      "premium": "Premium"
+    },
+    "items": {
+      "venue": "Salle",
+      "catering": "Traiteur",
+      "photography": "Photo et vidéo",
+      "music": "Musique",
+      "decor": "Décoration",
+      "neggafa": "Neggafa"
+    }
+  },
+  "quotePage": {
+    "hero": {
+      "eyebrow": "Demande de devis",
+      "title": "Décrivez votre mariage et recevez une demande claire.",
+      "description": "Ce formulaire prépare une demande structurée pour les prestataires. Il est déjà branché sur quoteService.createQuote() pour faciliter l'intégration backend."
+    },
+    "form": {
+      "sections": {
+        "contact": "Vos coordonnées",
+        "wedding": "Votre mariage",
+        "details": "Budget et besoins"
+      },
+      "fields": {
+        "fullName": "Nom complet",
+        "email": "Adresse e-mail",
+        "phone": "Téléphone",
+        "city": "Ville",
+        "category": "Type de prestataire",
+        "weddingDate": "Date du mariage",
+        "guestCount": "Nombre d'invités",
+        "budget": "Budget estimé",
+        "weddingSize": "Format du mariage",
+        "message": "Message"
+      },
+      "placeholders": {
+        "fullName": "Votre nom complet",
+        "email": "vous@example.com",
+        "phone": "+212 6 00 00 00 00",
+        "guestCount": "120",
+        "budget": "50000",
+        "message": "Décrivez le style souhaité, vos priorités et toute contrainte importante."
+      },
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours...",
+      "successTitle": "Demande envoyée",
+      "successDescription": "Votre demande de devis a été préparée avec succès.",
+      "errorTitle": "Impossible d'envoyer la demande pour le moment."
+    },
+    "validation": {
+      "fullNameRequired": "Indiquez votre nom complet.",
+      "emailInvalid": "Indiquez une adresse e-mail valide.",
+      "phoneRequired": "Indiquez un numéro de téléphone valide.",
+      "cityRequired": "Choisissez une ville.",
+      "categoryRequired": "Choisissez un type de prestataire.",
+      "weddingDateRequired": "Indiquez la date du mariage.",
+      "guestCountMin": "Indiquez au moins 20 invités.",
+      "budgetMin": "Indiquez un budget d'au moins 1 000 MAD.",
+      "weddingSizeRequired": "Choisissez un format de mariage.",
+      "messageRequired": "Ajoutez un message d'au moins 10 caractères."
+    },
+    "categories": {
+      "venue": "Salle de réception",
+      "photography": "Photographie",
+      "catering": "Traiteur",
+      "music": "Orchestre",
+      "decor": "Décoration",
+      "neggafa": "Neggafa"
+    },
+    "cities": {
+      "casablanca": "Casablanca",
+      "rabat": "Rabat",
+      "marrakech": "Marrakech",
+      "fes": "Fès",
+      "tangier": "Tanger",
+      "agadir": "Agadir"
+    },
+    "weddingSizes": {
+      "intimate": "Intime",
+      "medium": "Équilibré",
+      "large": "Grand mariage",
+      "grand": "Très grande réception"
+    }
+  },
+  "becomeProviderPage": {
+    "hero": {
+      "eyebrow": "Devenir prestataire",
+      "title": "Préparez votre présence sur Mariage Marocain 360.",
+      "description": "Cette page pose une base simple pour le futur parcours d'inscription prestataire, sans complexifier le MVP."
+    },
+    "items": [
+      {
+        "title": "Profil clair",
+        "description": "Présentez vos services, vos villes, vos tarifs indicatifs et vos points forts."
+      },
+      {
+        "title": "Demandes qualifiées",
+        "description": "Recevez des demandes structurées avec budget, date, ville et nombre d'invités."
+      },
+      {
+        "title": "Backend prêt",
+        "description": "La structure pourra être reliée à une API REST ou Spring Boot pour gérer les inscriptions."
+      }
+    ]
+  },
+  "theme": {
+    "switchToLight": "Activer le thème clair",
+    "switchToDark": "Activer le thème sombre"
+  },
+  "localeSwitcher": {
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "footer": {
+    "copyright": "© 2026 Mariage Marocain 360.",
+    "tagline": "Pensé pour les futurs mariés et les prestataires au Maroc."
+  }
+}
